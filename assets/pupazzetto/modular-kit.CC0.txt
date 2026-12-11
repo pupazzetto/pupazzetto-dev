@@ -66,3 +66,14 @@ SHA-256: 6b8f143fc81aa65724b5be6485aaf70dceb8f6c21acd92647fda052192f3d23b
 Phase J hand refinement v15 (2026-11-24): targeted digit-bank coverage; original phalanx shafts plus shallow axial cut-face caps with unchanged transverse footprint; original thenar thumb registration and axial frame. Fourteen independent phalanx solids, same CC0 provenance; palm/body/face/feet unchanged.
 Reproduce: node scripts/phase-j-hand-refinement-generate.mjs --check
 SHA-256: 74eabdbcb2b1efac2a576cf0c79c7130905021ab3ce6d8a6f7d1c1cd4b02b3d9
+
+Original-resolution restoration: verified CC0 indexed source recovered from
+e1e7f1b (original pack SHA-256 above). Fifteen body/face roles per variant
+use original Blender topology, or qualified fusions of original parts.
+Current frames, hierarchy, posed hands, fused feet, head and shaped eye
+features are retained. Right-side restoration mirrors the left source.
+Reproduce with node scripts/restore-character-resolution.mjs.
+
+Current man: 75,926 triangles / 38,063 indexed vertices.
+Current woman: 86,750 triangles / 43,475 indexed vertices.
+Current pack SHA-256: 1304d5dcc299936665c9cbeb8c51b7b00754ad8041d9fd55c118145c51ee14d1

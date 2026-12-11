@@ -20,3 +20,4 @@ const api = {
     },
 };
 Comlink.expose(api);
+//# sourceMappingURL=worker-entry.js.map

@@ -5,3 +5,4 @@
  * `OcctKernel.getRawModule()` / `getRawKernel()` for integrators (e.g. brepjs).
  */
 export {};
+//# sourceMappingURL=raw-types.js.map

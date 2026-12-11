@@ -161,3 +161,4 @@ export class XCAFDocument {
         }
     }
 }
+//# sourceMappingURL=xcaf-document.js.map

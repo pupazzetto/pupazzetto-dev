@@ -1521,3 +1521,4 @@ export class OcctKernel {
     }
 }
 _a = OcctKernel;
+//# sourceMappingURL=index.js.map

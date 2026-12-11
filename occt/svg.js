@@ -301,3 +301,4 @@ export function renderMultiviewSVG(kernel, shape, options = {}) {
         `<rect width="${totalW}" height="${totalH}" fill="${o.background}"/>` +
         `${panels}${footer}</svg>`);
 }
+//# sourceMappingURL=svg.js.map

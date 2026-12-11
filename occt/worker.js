@@ -88,3 +88,4 @@ export class OcctWorker {
         this.#worker.terminate();
     }
 }
+//# sourceMappingURL=worker.js.map
