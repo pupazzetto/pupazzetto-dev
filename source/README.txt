@@ -1,5 +1,6 @@
-Pupazzetto corresponding source for d91b605aac2dd909c4ba80e17374acf3045ae55d
-Download pupazzetto-source.zip for the application, licensed source assets, native wrapper, pinned toolchain setup and build scripts. Install locked dependencies with npm ci.
-To build the static editor, set PUPAZZETTO_TEST_BASE_PATH=/pupazzetto-dev and run npm run export.
-The native setup script documents the pinned CGAL, Boost, Eigen and Emscripten inputs and their hashes. CGAL, Eigen and the Emscripten SDK source archives are also served from vendor/.
-See the project LICENSE, THIRD_PARTY_NOTICES.md and native-licenses/ for licensing terms.
+Pupazzetto corresponding source for 7232f6569af487986e09cbce72bf30ea358d1b28
+
+pupazzetto-source.zip contains the application, licensed assets, native wrapper and build scripts. Install locked dependencies with npm ci.
+Set PUPAZZETTO_TEST_BASE_PATH=/pupazzetto-dev and NEXT_PUBLIC_SOURCE_CODE_URL=https://pupazzetto.github.io/pupazzetto-dev/source/pupazzetto-source.zip before npm run export.
+vendor/ includes CGAL, Eigen, Emscripten, occt-wasm v3.6.1 and its Open CASCADE submodule at 6e1fe656bf028bf0004482c389661587b269fc65.
+The pinned native setup script also lists the Boost archive and verifies build input checksums. See LICENSE, THIRD_PARTY_NOTICES.md and npm-notices/ for notices.

@@ -2,7 +2,7 @@
 
 Pupazzetto is a project by Dr. Fabio Mariani. This attribution does not replace component authorship.
 
-Assemble derives from [SketchForge-3D](https://github.com/Formsmith746/SketchForge-3D) by Formsmith746 and SketchForge contributors, under AGPL-3.0-only. The complete project license remains in [LICENSE](LICENSE); original source notices remain applicable.
+The assembly editor includes adapted code from [SketchForge-3D](https://github.com/Formsmith746/SketchForge-3D) by Formsmith746 and SketchForge contributors, under AGPL-3.0-only. The complete project license remains in [LICENSE](LICENSE). Original source notices remain applicable.
 
 Sculpt integrates and ports sculpting algorithms from [SculptGL](https://github.com/stephomi/sculptgl) by Stéphane Ginier, revision `8e45dafc0f7906e5238dfffc1a2df742bd25f29d`. It is an algorithm integration, not a second unmodified application. [Adaptation details](docs/SCULPTGL_BRUSH_PROVENANCE.md). The complete upstream MIT notice follows, unchanged:
 
@@ -31,5 +31,9 @@ SOFTWARE.
 ```
 
 Other bundled dependencies retain their distributed licenses and notices, including Three (MIT), three-mesh-bvh (MIT) and Manifold (Apache-2.0). Their package names and vendor APIs are unchanged.
+
+The interface uses [Lucide](https://lucide.dev/) icons (ISC). Stylized modular character geometry comes from Blender Studio Human Base Meshes v1.4.1, with Paul Kotelevets credited in the source metadata (CC0). See [character provenance](apps/web/public/assets/pupazzetto/modular-kit.CC0.txt) for the source archive, selected collections and conversion details.
+
+The CAD workers load [occt-wasm 3.6.1](https://github.com/andymai/occt-wasm/tree/v3.6.1). Its build tooling and wrapper are MIT or Apache-2.0. Its WebAssembly includes Open CASCADE Technology from [the pinned OCCT submodule](https://github.com/andymai/OCCT/tree/6e1fe656bf028bf0004482c389661587b269fc65), whose license and exception accompany that source. The development release provides both source archives in `source/vendor/`.
 
 The Sculpt recovery worker includes CGAL, Boost headers and the Emscripten runtime. See the [native recovery notices](native/sculpt-recovery/THIRD_PARTY_NOTICES.txt), [native component licenses](native/sculpt-recovery/licenses), and the corresponding-source link in the published editor's Settings.
