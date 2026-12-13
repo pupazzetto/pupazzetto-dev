@@ -37,3 +37,21 @@ The interface uses [Lucide](https://lucide.dev/) icons (ISC). Stylized modular c
 The CAD workers load [occt-wasm 3.6.1](https://github.com/andymai/occt-wasm/tree/v3.6.1). Its build tooling and wrapper are MIT or Apache-2.0. Its WebAssembly includes Open CASCADE Technology from [the pinned OCCT submodule](https://github.com/andymai/OCCT/tree/6e1fe656bf028bf0004482c389661587b269fc65), whose license and exception accompany that source. The development release provides both source archives in `source/vendor/`.
 
 The Sculpt recovery worker includes CGAL, Boost headers and the Emscripten runtime. See the [native recovery notices](native/sculpt-recovery/THIRD_PARTY_NOTICES.txt), [native component licenses](native/sculpt-recovery/licenses), and the corresponding-source link in the published editor's Settings.
+
+## Lucide icon license
+
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
