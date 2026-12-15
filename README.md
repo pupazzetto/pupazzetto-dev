@@ -13,7 +13,7 @@ Pupazzetto is a browser-based 3D modeling and sculpting application for creating
 
 ### Credits
 
-<img src="apps/web/public/assets/pupazzetto/pupazzetto-icon.svg" alt="" width="24"> Created by [Fabio Mariani](https://fabiomariani.github.io/).
+Created by [Fabio Mariani](https://fabiomariani.github.io/).
 
 Character models adapt [Paul Kotelevets’s modular primitives](apps/web/public/assets/pupazzetto/modular-kit.CC0.txt) from [Blender Studio Human Base Meshes](https://www.blender.org/download/demo-files/#assets).
 
